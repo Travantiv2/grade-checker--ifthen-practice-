@@ -38,10 +38,6 @@ A beginner Python project that calculates a student's letter grade based on thei
 ## What I Learned
 This project helped reinforce my understanding of Python conditional statements by allowing me to make decisions based on different test score ranges.
 
-## Future Improvements
-- Add input validation for scores outside the 0–100 range.
-- Calculate averages from multiple test scores.
-- Add additional student grading features.
 
 ## Project Status
 Completed
