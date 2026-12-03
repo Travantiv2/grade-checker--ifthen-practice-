@@ -1,0 +1,10 @@
+{
+  "title": "Grade Checker (more if/else statement practice)",
+  "description": "A beginner Python program that checks a student's grade and provides feedback based on their performance.",
+  "category": "Python",
+  "year": 2026,
+  "status": "Completed",
+  "technologies": ["Python"],
+  "icon": "gamepad-2",
+  "live_url": "https://github.com/Travantiv2/grade_checker"
+}
